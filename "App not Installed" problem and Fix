@@ -1,0 +1,9 @@
+// first bootload from adb. turn on usb debugging and root debugging.
+
+adb -d reboot bootloader
+
+//then boot to recovery mode 
+
+Advanced -> Enable ADB
+adb shell wipe-frp
+adb reboot
